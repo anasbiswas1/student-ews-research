@@ -1,0 +1,13 @@
+{
+ "round": 2,
+ "B": 10000,
+ "files": [
+  "rev_r2_context_adjusted_fpr_B10k.csv",
+  "rev_r2_transfer_2014J_B10k.csv",
+  "rev_r2_ece_matched_null.csv",
+  "rev_r2_ece_matched_null_draws.csv",
+  "rev_r2_table13_with_budgets.csv"
+ ],
+ "context_matches_sept": true,
+ "transfer_matches_sept": true
+}
