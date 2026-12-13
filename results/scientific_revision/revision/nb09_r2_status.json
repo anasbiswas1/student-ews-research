@@ -6,8 +6,17 @@
   "rev_r2_transfer_2014J_B10k.csv",
   "rev_r2_ece_matched_null.csv",
   "rev_r2_ece_matched_null_draws.csv",
-  "rev_r2_table13_with_budgets.csv"
+  "rev_r2_table13_with_budgets.csv",
+  "rev_r2_failonly_fpr_gap_imd_B10k.csv",
+  "rev_r2_multiplicity_all_fpr_B10k.csv",
+  "rev_r2_multiplicity_change_log.csv",
+  "rev_r2_table8_failonly_B10k.csv"
  ],
  "context_matches_sept": true,
- "transfer_matches_sept": true
+ "transfer_matches_sept": true,
+ "failonly_matches_nb08": true,
+ "family_point_estimates_unchanged": true,
+ "p_values_at_floor": [
+  "fpr_imd_failonly_wk10"
+ ]
 }
